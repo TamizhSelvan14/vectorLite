@@ -1,0 +1,7 @@
+{
+    "query": "checkout service database timeout with p95 latency spike",
+    "embedding": [0.75, 0.65, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "filters": {
+        "type": "runbook"
+    }
+}

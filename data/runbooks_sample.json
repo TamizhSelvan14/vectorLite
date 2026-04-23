@@ -1,0 +1,184 @@
+{
+    "dimension": 8,
+    "records": [
+        {
+            "embedding": [
+                0.707099974155426,
+                0.707099974155426,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_db_timeout",
+            "metadata": {
+                "category": "database",
+                "service": "checkout",
+                "severity": "P1",
+                "type": "runbook"
+            },
+            "text": "Steps to investigate database timeouts, connection pool exhaustion, slow queries, and active rollbacks."
+        },
+        {
+            "embedding": [
+                0.800000011920929,
+                0.6000000238418579,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_connection_pool",
+            "metadata": {
+                "category": "database",
+                "service": "billing",
+                "severity": "P2",
+                "type": "runbook"
+            },
+            "text": "Billing database pool expansion guidelines and connection leakage tracing using pg_stat_activity."
+        },
+        {
+            "embedding": [
+                0.0,
+                0.0,
+                0.707099974155426,
+                0.707099974155426,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_high_api_latency",
+            "metadata": {
+                "category": "latency",
+                "service": "gateway",
+                "severity": "P1",
+                "type": "runbook"
+            },
+            "text": "Mitigation steps for HTTP 504 Gateway Timeout errors, API rate limiting configurations, and downstream circuit breakers."
+        },
+        {
+            "embedding": [
+                0.0,
+                0.0,
+                0.800000011920929,
+                0.6000000238418579,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_cache_failure",
+            "metadata": {
+                "category": "latency",
+                "service": "cache",
+                "severity": "P2",
+                "type": "runbook"
+            },
+            "text": "Resolving Redis cache eviction storms, resizing AWS ElastiCache instances, and setting TTL policies."
+        },
+        {
+            "embedding": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.707099974155426,
+                0.707099974155426,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_kafka_lag",
+            "metadata": {
+                "category": "messaging",
+                "service": "notification",
+                "severity": "P2",
+                "type": "runbook"
+            },
+            "text": "Troubleshooting Kafka consumer group lag spikes, rebalancing triggers, and partitions scaling."
+        },
+        {
+            "embedding": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.707099974155426,
+                0.707099974155426
+            ],
+            "id": "runbook_bad_deployment",
+            "metadata": {
+                "category": "deployment",
+                "service": "checkout",
+                "severity": "P1",
+                "type": "runbook"
+            },
+            "text": "How to perform an emergency rollback of checkout-service container versions in Kubernetes cluster."
+        },
+        {
+            "embedding": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.800000011920929,
+                0.6000000238418579
+            ],
+            "id": "runbook_regional_outage",
+            "metadata": {
+                "category": "infrastructure",
+                "service": "all",
+                "severity": "P0",
+                "type": "runbook"
+            },
+            "text": "AWS us-east-1 regional failover guide, routing traffic to us-west-2 using Route53 DNS updates."
+        },
+        {
+            "embedding": [
+                0.10000000149011612,
+                0.0,
+                0.10000000149011612,
+                0.0,
+                0.0,
+                0.0,
+                0.699999988079071,
+                0.699999988079071
+            ],
+            "id": "runbook_auth_failure",
+            "metadata": {
+                "category": "security",
+                "service": "auth",
+                "severity": "P1",
+                "type": "runbook"
+            },
+            "text": "Remediating OAuth token validation failures, checking active directory sync latency, and rotates credentials."
+        },
+        {
+            "embedding": [
+                0.699999988079071,
+                0.699999988079071,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            ],
+            "id": "runbook_extra_db",
+            "metadata": {
+                "category": "database",
+                "service": "checkout",
+                "type": "runbook"
+            },
+            "text": "Extra test runbook"
+        }
+    ]
+}
