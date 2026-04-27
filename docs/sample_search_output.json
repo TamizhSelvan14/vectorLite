@@ -1,0 +1,35 @@
+[
+    {
+        "id": "runbook_connection_pool",
+        "metadata": {
+            "category": "database",
+            "service": "billing",
+            "severity": "P2",
+            "type": "runbook"
+        },
+        "score": 0.9975095987319946,
+        "text": "Billing database pool expansion guidelines and connection leakage tracing using pg_stat_activity."
+    },
+    {
+        "id": "runbook_db_timeout",
+        "metadata": {
+            "category": "database",
+            "service": "checkout",
+            "severity": "P1",
+            "type": "runbook"
+        },
+        "score": 0.9974586963653564,
+        "text": "Steps to investigate database timeouts, connection pool exhaustion, slow queries, and active rollbacks."
+    },
+    {
+        "id": "runbook_auth_failure",
+        "metadata": {
+            "category": "security",
+            "service": "auth",
+            "severity": "P1",
+            "type": "runbook"
+        },
+        "score": 0.07556891441345215,
+        "text": "Remediating OAuth token validation failures, checking active directory sync latency, and rotates credentials."
+    }
+]

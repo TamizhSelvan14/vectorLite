@@ -1,0 +1,7 @@
+Dataset: 10000 vectors
+Dimension: 384
+Queries: 100
+TopK: 5
+Average latency: 11.72 ms
+P50 latency: 11.62 ms
+P95 latency: 13.21 ms
